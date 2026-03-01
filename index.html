@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grocy Online</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #333;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: inline-block;
+    }
+    nav a:hover {
+      background-color: #575757;
+    }
+    main {
+      padding: 20px;
+    }
+    .product {
+      display: inline-block;
+      width: 200px;
+      margin: 10px;
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #333;
+      color: white;
+      margin-top: 20px;
+    }
+    video {
+      width: 100%;
+      max-width: 600px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Grocy Online Grocery</h1>
+  </header>
+  <nav>
+    <a href="#products">Products</a>
+    <a href="#video">Demo</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <section id="products">
+      <h2>Our Products</h2>
+      <div class="product">
+        <img src="https://via.placeholder.com/200?text=Sugar" alt="Sugar">
+        <h3>Sugar (5kg)</h3>
+        <p>$10</p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/200?text=Rice" alt="Rice">
+        <h3>Rice (10kg)</h3>
+        <p>$25</p>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/200?text=Soap" alt="Soap">
+        <h3>Soap</h3>
+        <p>$2</p>
+      </div>
+    </section>
+
+    <section id="video">
+      <h2>Watch Our Store in Action</h2>
+      <video controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: grocy@example.com</p>
+      <p>Phone: +256 700 000 000</p>
+    </section>
+  </main>
+  <footer>
+    &copy; 2026 Grocy Online. All rights reserved.
+  </footer>
+</body>
+</html>
